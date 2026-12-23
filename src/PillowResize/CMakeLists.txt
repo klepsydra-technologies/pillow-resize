@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.1)
+cmake_minimum_required(VERSION 3.20)
 
 # All files.cc in.and its subfolders.Define variable CURRENT_SRC
 file(GLOB_RECURSE CURRENT_SRC "*.cc")
